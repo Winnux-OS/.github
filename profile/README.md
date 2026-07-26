@@ -17,11 +17,11 @@ claim is made without documented test evidence.
 
 ## Repositories
 
-- [winnux-os](https://github.com/Vexcraft-io/winnux-os) — system image,
+- [winnux-os](https://github.com/Winnux-OS/winnux-os) — system image,
   packages, policies, services, applications, tests, and documentation.
-- [winnux-kernel](https://github.com/Vexcraft-io/winnux-kernel) — kernel
+- [winnux-kernel](https://github.com/Winnux-OS/winnux-kernel) — kernel
   baselines and documented downstream patches.
-- [winnux-agent-fleet](https://github.com/Vexcraft-io/winnux-agent-fleet) —
+- [winnux-agent-fleet](https://github.com/Winnux-OS/winnux-agent-fleet) —
   agent profiles and collaboration infrastructure.
 
 ## Project principles
@@ -37,6 +37,5 @@ claim is made without documented test evidence.
 ## Links
 
 - [Website](https://winnux.org)
-- [Security policy](https://github.com/Vexcraft-io/winnux-os/security/policy)
-- [Contributing](https://github.com/Vexcraft-io/winnux-os/blob/main/CONTRIBUTING.md)
-
+- [Security policy](https://github.com/Winnux-OS/winnux-os/security/policy)
+- [Contributing](https://github.com/Winnux-OS/winnux-os/blob/main/CONTRIBUTING.md)
